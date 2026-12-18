@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meilin Suo is a robotics researcher working on embodied AI, vision-language-action models, teleoperation, and real-world robot learning.">
+  <meta name="author" content="Meilin Suo">
+  <meta property="og:title" content="Meilin Suo — Robotics & Embodied AI">
+  <meta property="og:description" content="Embodied AI research across constraints, vision-language-action models, teleoperation, and deployable robot learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://affulas.github.io/">
+  <meta property="og:image" content="https://affulas.github.io/assets/loopros-figure.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <title>Meilin Suo — Robotics & Embodied AI</title>
+</head>
+<body>
+  <main class="page">
+    <header class="bio" id="about">
+      <div class="bio-text">
+        <h1 class="name">Meilin Suo <span lang="zh-CN">所玫霖</span></h1>
+        <p class="bio-links">
+          <a href="mailto:suoml0528@163.com">Email</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://github.com/AFFULAS" target="_blank" rel="noreferrer">GitHub</a>
+          <span aria-hidden="true">/</span>
+          <a href="assets/Meilin-Suo-CV.pdf" target="_blank" rel="noreferrer">Curriculum Vitae</a>
+        </p>
+
+        <h2>About Me</h2>
+        <p>I am a joint M.S. student in Robotics Science and Engineering at Northeastern University and Tianjin University, working in the Embodied Brain Laboratory.</p>
+        <p>My research asks how a robot can improve its behavior without losing physical validity. I build systems that connect logical constraints, expert demonstrations, vision-language-action models, and execution feedback across simulation and real hardware.</p>
+        <p>The goal is practical embodied intelligence: policies that can adapt to new evidence, explain why an action should be trusted, and remain deployable on the machines available today.</p>
+      </div>
+
+      <div class="bio-photo">
+        <img src="assets/meilin-suo-portrait.jpg" width="346" height="470" alt="Portrait of Meilin Suo">
+      </div>
+    </header>
+
+    <section class="section" id="research">
+      <div class="section-heading">
+        <h2>Research</h2>
+        <p class="section-intro">My work connects the reasoning layer of embodied agents with the physical checks required for reliable manipulation.</p>
+      </div>
+
+      <ol class="research-list">
+        <li><strong>Logical structure</strong> · Extract intent, object roles, preconditions, and completion criteria from demonstrations, instructions, and observations so an agent can decide what to try next.</li>
+        <li><strong>Physical grounding</strong> · Use visual feedback, kinematic checks, joint limits, and execution receipts to catch failures that purely generative policies can miss.</li>
+        <li><strong>Recursive improvement</strong> · Turn local corrections into reusable experience, test whether the correction transfers, and retain valid knowledge without retraining foundation-model weights.</li>
+      </ol>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="section-heading">
+        <h2>Publications &amp; manuscripts</h2>
+      </div>
+
+      <article class="feature">
+        <a class="feature-media" href="https://arxiv.org/abs/2612.16642" target="_blank" rel="noreferrer">
+          <img src="assets/loopros-figure.webp" width="991" height="676" alt="Overview figure from the LoopROS paper" loading="lazy">
+        </a>
+        <div class="feature-copy">
+          <p class="meta">CVPR 2027 · Under Review · First Author</p>
+          <h3><a href="https://arxiv.org/abs/2612.16642" target="_blank" rel="noreferrer">LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints</a></h3>
+          <p>LoopROS connects in-context logical constraints with segmentwise physical tuning to improve robot behavior from experience while keeping model weights fixed. It combines task intent, executable motion, and execution feedback in a deployable closed loop.</p>
+          <p class="result-line"><strong>83.88</strong> average score <span>·</span> <strong>80.33%</strong> success across 42 RoboDojo tasks</p>
+          <p class="link-line"><a href="https://arxiv.org/abs/2612.16642" target="_blank" rel="noreferrer">Paper</a> <span>/</span> <a href="https://loopmaster.ai/loopros" target="_blank" rel="noreferrer">Project website</a></p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <a class="feature-media" href="https://github.com/box2ai-robotics/bocon" target="_blank" rel="noreferrer">
+          <img src="assets/bocon-demo.webp" width="719" height="404" alt="A BoCon teleoperation demonstration with two Joy-Con controllers" loading="lazy">
+        </a>
+        <div class="feature-copy">
+          <p class="meta">IEEE Transactions on Human-Machine Systems · First Author</p>
+          <h3><a href="https://arxiv.org/abs/2612.17981" target="_blank" rel="noreferrer">BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework</a></h3>
+          <p>BoCon lowers the barrier to robot data collection with affordable Joy-Con teleoperation, broad arm compatibility, and MuJoCo-based kinematic validation. The system has grown into a practical entry point for embodied-AI teaching and research.</p>
+          <p class="link-line"><a href="https://arxiv.org/abs/2612.17981" target="_blank" rel="noreferrer">Paper</a> <span>/</span> <a href="https://github.com/box2ai-robotics/bocon" target="_blank" rel="noreferrer">GitHub</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <h2>Robotics projects</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-row">
+          <div class="project-meta">
+            <p>2026.05–2026.08</p>
+            <p>VLA fine-tuning &amp; deployment</p>
+          </div>
+          <div class="project-copy">
+            <h3>ZhiJing Dual-Arm</h3>
+            <p>A spatial-intelligent mobile dual-arm robot for home services. I integrated AgileX NERO arms, a mobile base, LiDAR, FAST-LIVO2 SLAM, and an SFT-tuned π0.5 VLA model to complete autonomous navigation, garment folding, and storage workflows.</p>
+            <p class="small-note">First Prize, National Finals · 21st China Postgraduate Electronic Design Competition</p>
+          </div>
+        </article>
+
+        <article class="project-row">
+          <div class="project-meta">
+            <p>Open-source repository</p>
+            <p>RLBench · ACT · Diffusion Policy</p>
+          </div>
+          <div class="project-copy">
+            <h3><a href="https://github.com/AFFULAS/FMTrans" target="_blank" rel="noreferrer">FMTrans / RLBench-ACT</a></h3>
+            <p>My public GitHub repository provides a robotics-learning workspace for demonstration collection, ACT and Diffusion Policy training, and evaluation in RLBench with support for Sawyer, Panda, and UR5 environments.</p>
+            <p class="link-line"><a href="https://github.com/AFFULAS/FMTrans" target="_blank" rel="noreferrer">View repository</a></p>
+          </div>
+        </article>
+
+        <article class="project-row">
+          <div class="project-meta">
+            <p>2025.01–2026.05</p>
+            <p>Open hardware &amp; robot learning</p>
+          </div>
+          <div class="project-copy">
+            <h3><a href="https://github.com/box2ai-robotics/bocon" target="_blank" rel="noreferrer">BoCon Community Stack</a></h3>
+            <p>An open, low-cost path from teleoperation and data capture to simulation validation, policy training, and real-time inference across a growing set of robot arms and classrooms.</p>
+            <p class="link-line"><a href="https://github.com/box2ai-robotics/bocon" target="_blank" rel="noreferrer">GitHub</a> <span>/</span> <a href="https://arxiv.org/abs/2612.17981" target="_blank" rel="noreferrer">Paper</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="recognition">
+      <div class="section-heading">
+        <h2>Selected honors</h2>
+      </div>
+
+      <div class="award-list">
+        <div class="award">
+          <p class="award-year">2026</p>
+          <p><strong>First Prize, National Finals</strong><br>21st China Postgraduate Electronic Design Competition · Embodied Intelligence Development Track</p>
+        </div>
+        <div class="award">
+          <p class="award-year">2023</p>
+          <p><strong>China Robot Competition &amp; RoboCup China Open</strong><br>First Prize, Beijing Special Event and National Finals · National Runner-up, Quadruped Bionic Robot Track</p>
+        </div>
+        <div class="award">
+          <p class="award-year">2022</p>
+          <p><strong>China Robot Competition &amp; RoboCup China Open</strong><br>First Prize, National Finals · National Runner-up, Supermarket Assistant Robot Track</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="background">
+      <div class="section-heading">
+        <h2>Education &amp; working stack</h2>
+      </div>
+
+      <div class="education-grid">
+        <article>
+          <p class="meta">2025–2028</p>
+          <h3>Northeastern University &amp; Tianjin University</h3>
+          <p>Joint M.S. Student · Robotics Science and Engineering<br>Embodied Brain Laboratory</p>
+        </article>
+        <article>
+          <p class="meta">2021–2025</p>
+          <h3>Qufu Normal University</h3>
+          <p>B.Eng. · Automation<br>GPA 3.66 · Rank 10/137 · Recommended for graduate admission</p>
+        </article>
+      </div>
+
+      <div class="stack-grid">
+        <div>
+          <p class="label">Models &amp; methods</p>
+          <p>ACT, Flow Matching, Diffusion Policy, Real-Time Chunking, OpenVLA, π0, π0.5, SmolVLA</p>
+        </div>
+        <div>
+          <p class="label">Robot platforms</p>
+          <p>AgileX NERO, ARX R5, ARX LIFT2, SO101, LeKiwi, Seeed reBot, HEI-Rebot-LIFT</p>
+        </div>
+        <div>
+          <p class="label">Simulation &amp; tooling</p>
+          <p>RLBench, RoboDojo, CoppeliaSim, MuJoCo, Isaac Sim, PyTorch, Python</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Meilin Suo</p>
+      <p class="footer-links"><a href="mailto:suoml0528@163.com">Email</a> <span>/</span> <a href="https://github.com/AFFULAS" target="_blank" rel="noreferrer">GitHub</a> <span>/</span> <a href="assets/Meilin-Suo-CV.pdf" target="_blank" rel="noreferrer">CV</a></p>
+    </footer>
+  </main>
+</body>
+</html>
